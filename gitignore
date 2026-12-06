@@ -1,0 +1,10 @@
+# Your personal data - don't publish it
+expenses.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
