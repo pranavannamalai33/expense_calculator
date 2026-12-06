@@ -22,10 +22,6 @@ Customisation
 
 Open expense_calculator.py and edit the settings at the top to change the currency symbol, categories and colours.
 
-Screenshot
-
-Add a screenshot here: ![App screenshot](screenshot.png)
-
 License
 
 MIT
